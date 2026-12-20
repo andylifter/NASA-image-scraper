@@ -3,6 +3,8 @@
 Веб-приложение на Flask, которое автоматически загружает свежие снимки NASA и отображает их в галерее.  
 A Flask web app that automatically fetches fresh NASA imagery and displays it in a gallery.
 
+![Preview](docs/preview.png)
+
 ## ✨ Возможности / Features
 
 - 🚀 **Curiosity, Perseverance** — последние raw-снимки с марсоходов (NASA Raw Images API)
