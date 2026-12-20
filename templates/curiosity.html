@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="photos" id="photos">
+        {% for i in photos_curiosity %}
+            <img class="img_id" src="{{ url_for('static', filename=i) }}" alt="Curiosity" loading="lazy">
+        {% endfor %}
+    </div>
+{% endblock %}

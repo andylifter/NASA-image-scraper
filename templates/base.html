@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="{{ url_for('static', filename='img/favicon.png') }}" type="image/x-icon">
+    <link type="text/css" href="{{ url_for('static', filename='css/index.css') }}" rel="stylesheet" />
+    <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+    <title>{{ title }}</title>
+</head>
+
+<body>
+    <header class="header">
+        <button class="nav-btn" id="nav-btn">&#9776;</button>
+        <a href="/" class="logo">{{ title }}</a>
+
+        <nav class="navbar" id="navbar">
+            <a class="nav-link" href="/curiosity">curiosity</a>
+            <a class="nav-link" href="/perseverance">perseverance</a>
+            <a class="nav-link" href="/deep-space">deep space</a>
+            <a class="nav-link" href="/solar-system">solar system</a>
+            <a class="nav-link" href="/">home</a>
+        </nav>
+    </header>
+
+    {% block content %} {% endblock %}
+</body>
+</html>

@@ -1,0 +1,22 @@
+.env
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+test.ipynb
+
+# Скачанные фото
+static/Curiosity/*
+static/Perseverance/*
+static/DeepSpace/*
+static/SolarSystem/*
+
+!static/Curiosity/.gitkeep
+!static/Perseverance/.gitkeep
+!static/DeepSpace/.gitkeep
+!static/SolarSystem/.gitkeep
+
